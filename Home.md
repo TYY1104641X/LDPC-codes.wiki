@@ -8,6 +8,9 @@ This page mainly reviews information theory and some popular error-correcting co
 
    5G NR LDPC, https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CF52C26874AF5E00883E00B6E1F907C7/S2048770319000106a.pdf/an_overview_of_channel_coding_for_5g_nr_cellular_communications.pdf
 
+   Implementation of Low-Density Parity-Check codes for 5G NR shared channels, https://www.diva-portal.org/smash/get/diva2:1611415/FULLTEXT01.pdf
+
+
 2 Convolutional codes,  https://www.cs.princeton.edu/courses/archive/spring18/cos463/lectures/L09-viterbi.pdf
                    
    Convolutional Codes, http://www.ii.uib.no/~eirik/INF244/Lectures/Lecture06
