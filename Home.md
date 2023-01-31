@@ -6,6 +6,8 @@ This page mainly reviews information theory and some popular error-correcting co
 
 1 LDPC codes,  https://www.itsoc.org/conferences/schools/past-schools/na-school-2009/lecture-files/Costello-3.pdf
 
+   5G NR LDPC, https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CF52C26874AF5E00883E00B6E1F907C7/S2048770319000106a.pdf/an_overview_of_channel_coding_for_5g_nr_cellular_communications.pdf
+
 2 Convolutional codes,  https://www.cs.princeton.edu/courses/archive/spring18/cos463/lectures/L09-viterbi.pdf
                    
                         http://www.ii.uib.no/~eirik/INF244/Lectures/Lecture06
