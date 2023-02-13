@@ -17,6 +17,8 @@ This page mainly reviews information theory and some popular error-correcting co
 
       Convolutional codes, https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/pages/readings/
 
+      Convolutional codes, https://www.eee.hku.hk/~sdma/elec7073/Part2-3-Convolutional%20codes.pdf
+
 3 Reed-Solomon codes, http://ptgmedia.pearsoncmg.com/images/art_sklar7_reed-solomon/elementlinks/art_sklar7_reed-solomon.pdf
 
 4 BCH codes, http://web.ntpu.edu.tw/~yshan/BCH_code.pdf
