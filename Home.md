@@ -13,7 +13,9 @@ This page mainly reviews information theory and some popular error-correcting co
 
 2 Convolutional codes,  https://www.cs.princeton.edu/courses/archive/spring18/cos463/lectures/L09-viterbi.pdf
                    
-   Convolutional Codes, http://www.ii.uib.no/~eirik/INF244/Lectures/Lecture06
+      Convolutional Codes, http://www.ii.uib.no/~eirik/INF244/Lectures/Lecture06
+
+      Convolutional codes, https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/pages/readings/
 
 3 Reed-Solomon codes, http://ptgmedia.pearsoncmg.com/images/art_sklar7_reed-solomon/elementlinks/art_sklar7_reed-solomon.pdf
 
