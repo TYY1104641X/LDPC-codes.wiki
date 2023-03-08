@@ -23,5 +23,9 @@ This page mainly reviews information theory and some popular error-correcting co
 
 4 BCH codes, http://web.ntpu.edu.tw/~yshan/BCH_code.pdf
 
-5 Hamming codes, 
+5 Hamming codes, Cyclic codes, and Fire codes
+
+  Error-Correcting Codes, Matej Boguszak, http://orion.towson.edu/~mzimand/ainternetalg/ErrorCorrectingCodes-Tutorial.pdf
+  
+
 
