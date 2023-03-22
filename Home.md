@@ -26,6 +26,9 @@ This page mainly reviews information theory and some popular error-correcting co
 5 Hamming codes, Cyclic codes, and Fire codes
 
   Error-Correcting Codes, Matej Boguszak, http://orion.towson.edu/~mzimand/ainternetalg/ErrorCorrectingCodes-Tutorial.pdf
-  
+ 
+
+6 Polor code
+  https://medium.com/5g-nr/polar-codes-703336e9f26b
 
 
